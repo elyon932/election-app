@@ -1,0 +1,9 @@
+[project]
+name = "election-app"
+version = "0.1.0"
+description = "A simple app for electing a condo president."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "matplotlib>=3.10.8",
+]
